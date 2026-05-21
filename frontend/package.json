@@ -1,0 +1,10 @@
+{
+  "name": "@pulseteam/frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo 'frontend build placeholder'",
+    "lint": "echo 'frontend lint placeholder'"
+  }
+}

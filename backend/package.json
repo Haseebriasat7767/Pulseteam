@@ -1,0 +1,14 @@
+{
+  "name": "@pulseteam/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "build": "echo 'backend build placeholder'",
+    "lint": "echo 'backend lint placeholder'"
+  },
+  "dependencies": {
+    "mongodb": "^6.16.0"
+  }
+}
