@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "node backend/src/server.js & open frontend/index.html",
     "backend": "node backend/src/server.js",
-    "build": "echo 'MVP complete'",
+    "start": "node backend/src/server.js",
+    "build": "cd backend && npm install",
     "format": "echo 'linting'"
   },
   "dependencies": {}
